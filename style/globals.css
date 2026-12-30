@@ -1,0 +1,27 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --main-font-size: 1.2rem;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: auto;
+}
+
+.main {
+    min-height: 100%;
+}
+
+.footer__text {
+    margin: auto;
+}
